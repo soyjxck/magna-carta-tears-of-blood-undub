@@ -14,6 +14,8 @@
 Restores the original Korean **or** Japanese voice acting in the USA PS2 release of *Magna Carta: Tears of Blood* (SLUS-21221). Two separate xdelta patches — pick whichever VO you prefer. Cutscenes use the source region's audio; in-game dialog runs from the source region's audio archive while the UI / item / dialog text stays English. Both patches have English subtitles (by GXZ95) burned into the cutscenes — the Japanese subtitles mirror the Korean translation line-for-line across every dialogue cutscene.
 
 <p align="center">
+  <a href="https://github.com/soyjxck/magna-carta-tears-of-blood-undub/releases/latest"><img src=".github/buttons/download.svg" height="42" alt="Download patches"></a>
+  &nbsp;
   <a href="https://ko-fi.com/soyjack"><img src=".github/buttons/kofi.svg" height="42" alt="Support on Ko-fi"></a>
   &nbsp;
   <a href="https://buymeacoffee.com/soyjack"><img src=".github/buttons/coffee.svg" height="42" alt="Buy Me a Coffee"></a>
