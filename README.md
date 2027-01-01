@@ -6,7 +6,7 @@
 [![Total release asset downloads](https://img.shields.io/github/downloads/soyjxck/magna-carta-tears-of-blood-undub/total?label=downloads&color=2278c4&labelColor=282C34)](https://github.com/soyjxck/magna-carta-tears-of-blood-undub/releases)
 [![GitHub stars](https://img.shields.io/github/stars/soyjxck/magna-carta-tears-of-blood-undub?style=flat&label=stars&color=e7ac3b&labelColor=282C34)](https://github.com/soyjxck/magna-carta-tears-of-blood-undub/stargazers)
 [![Open issues](https://img.shields.io/github/issues/soyjxck/magna-carta-tears-of-blood-undub?label=issues&color=8658bb&labelColor=282C34)](https://github.com/soyjxck/magna-carta-tears-of-blood-undub/issues)
-![license unspecified](https://img.shields.io/badge/license-unspecified-646d79?labelColor=282C34)
+[![Source license MIT](https://img.shields.io/badge/source%20license-MIT-298168?labelColor=282C34)](LICENSE)
 ![PS2 USA](https://img.shields.io/badge/PS2-USA-245497?labelColor=282C34)
 
 </div>
@@ -155,3 +155,9 @@ Inspired by [@soyjxck](https://github.com/soyjxck)'s prior PS2 undub patches:
 - [fma-crimson-elixir-undub](https://github.com/soyjxck/fma-crimson-elixir-undub)
 
 SofDec MPEG-PS muxing/demuxing via [`sfd-muxer`](https://github.com/soyjxck/sfd-muxer), ported from [nebulas-star/SFD_Muxer](https://github.com/nebulas-star/SFD_Muxer).
+
+## License
+
+The original patching tools in [patch.py](patch.py) and [lib/](lib/) are available under the [MIT License](LICENSE).
+
+This licence excludes the subtitles in [subs/](subs/) contributed by GXZ95, the original game and its assets, and third-party materials. Their respective rights holders retain their rights.
