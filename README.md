@@ -1,4 +1,15 @@
-# Magna Carta: Tears of Blood — Undub Patch
+<p align="center"><img src=".github/project-header.svg" width="100%" alt="Magna Carta — Tears of Blood  /  Undub Patch"></p>
+
+<div align="center">
+
+[![Latest version](https://img.shields.io/github/v/release/soyjxck/magna-carta-tears-of-blood-undub?include_prereleases&sort=date&label=version&color=3875bf&labelColor=282C34)](https://github.com/soyjxck/magna-carta-tears-of-blood-undub/releases)
+[![Total release asset downloads](https://img.shields.io/github/downloads/soyjxck/magna-carta-tears-of-blood-undub/total?label=downloads&color=2278c4&labelColor=282C34)](https://github.com/soyjxck/magna-carta-tears-of-blood-undub/releases)
+[![GitHub stars](https://img.shields.io/github/stars/soyjxck/magna-carta-tears-of-blood-undub?style=flat&label=stars&color=e7ac3b&labelColor=282C34)](https://github.com/soyjxck/magna-carta-tears-of-blood-undub/stargazers)
+[![Open issues](https://img.shields.io/github/issues/soyjxck/magna-carta-tears-of-blood-undub?label=issues&color=8658bb&labelColor=282C34)](https://github.com/soyjxck/magna-carta-tears-of-blood-undub/issues)
+![license unspecified](https://img.shields.io/badge/license-unspecified-646d79?labelColor=282C34)
+![PS2 USA](https://img.shields.io/badge/PS2-USA-245497?labelColor=282C34)
+
+</div>
 
 Restores the original Korean **or** Japanese voice acting in the USA PS2 release of *Magna Carta: Tears of Blood* (SLUS-21221). Two separate xdelta patches — pick whichever VO you prefer. Cutscenes use the source region's audio; in-game dialog runs from the source region's audio archive while the UI / item / dialog text stays English. Both patches have English subtitles (by GXZ95) burned into the cutscenes — the Japanese subtitles mirror the Korean translation line-for-line across every dialogue cutscene.
 
